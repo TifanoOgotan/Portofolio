@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tifano Ogotan</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='WebPortofolio/css/style.css') }}"/>
+
+    <!-- Box Icons -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='plugin/boxicons/css/boxicons.min.css') }}"/>
+
+</head>
+
+<body>
+    <!-- Header Design -->
+    <header class="header">
+        <a href="#home" class="logo">Ifan</a>
+
+        <i class="bx bx-menu" id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#project">Project</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section Design -->
+    <section class="home" id="home">
+        <div class="home-img">
+            <img src="{{ url_for('static', filename='WebPortofolio/images/dazai.gif') }}" alt="">
+        </div>
+        <div class="home-content">
+            <h3>Hi, It's Me</h3>
+            <h1>Tifano Eng Ogotan</h1>
+            <h3 class="typing-text">and I'm a <span></span></h3>
+            <p>Software Developer | Focused on Tech Innovation & Problem Solving | Code. Games. Music.</p>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/tifanoengogotan" target="_blank" rel="noopener noreferrer"><i class="bx bxl-linkedin"></i></a>
+                <a href="https://github.com/TifanoOgotan" target="_blank" rel="noopener noreferrer"><i class="bx bxl-github"></i></a>
+                <a href="https://www.instagram.com/tifanoogotan/" target="_blank" rel="noopener noreferrer"><i class="bx bxl-instagram"></i></a>
+            </div>
+            <a href="#" class="cv-btn">Download CV</a>
+        </div>
+    </section>
+
+    <!-- About Section Design -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <h2 class="heading">About Me</h2>
+            <h3 class="typing-text"><span></span></h3>
+            <p>a Software Developer who’s passionate about backend development and solving problems behind the scenes. I love building scalable, high-performance systems and crafting clean, efficient APIs. Frontend isn’t my strongest area, but I always do my best to deliver clean and functional interfaces when needed. Also a gamer and music lover, because balance matters. Always up for learning new tech and working on exciting projects.</p>   
+        </div>
+        <div class="about-img">
+            <img src="{{ url_for('static', filename='WebPortofolio/images/ifan_sg.jpg') }}" alt="">
+        </div>
+    </section>
+     
+</body>
+
+</html>
